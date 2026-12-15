@@ -1,1 +1,26 @@
-тут кеш
+{
+  "launcherVersion": "1.1.0",
+  "serverName": "REDAPPLE CRMP",
+  "serverIp": "54.38.117.79",
+  "serverPort": 7771,
+  "cacheVersion": "V7",
+  "cacheUrl": "ТУТ ВСТАВЬ ССЫЛКУ НА ZIP КЕША С GOOGLE ДИСКА",
+  "cacheSha256": "",
+  "apkUrl": "ТУТ ВСТАВЬ ПРЯМУЮ HTTPS ССЫЛКУ НА APK",
+  "iosUpdateUrl": "",
+  "communityUrl": "https://vk.com/redapple_rp",
+  "testMode": true,
+  "_instructions": {
+    "launcherVersion": "Версия установленного приложения сравнивается с этим полем. Совпадает — обновление не требуется; отличается — предлагается обновление. Подпись JSON не нужна.",
+    "serverName": "Тут название сервера.",
+    "serverIp": "Тут IPv4 сервера. В публичном JSON виден всем.",
+    "serverPort": "Тут порт сервера числом.",
+    "cacheVersion": "V7 — встроенный индекс 629 файлов.",
+    "cacheUrl": "Тут ссылка Google Drive на ОДИН полный ZIP, доступ «всем у кого есть ссылка».",
+    "cacheSha256": "Необязательный SHA-256 полного ZIP, 64 строчные hex-символа; проверка каждого файла V7 обязательна.",
+    "apkUrl": "Тут прямая HTTPS-ссылка на подписанный APK, той же подписью и package ID.",
+    "iosUpdateUrl": "Тут HTTPS-ссылка на TestFlight/App Store; IPA не устанавливается через APK.",
+    "communityUrl": "Тут ссылка ВК.",
+    "testMode": "true — не блокировать вход из-за отсутствия ответа статуса; false — обычная проверка."
+  }
+}
