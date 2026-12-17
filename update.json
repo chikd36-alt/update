@@ -22,7 +22,7 @@
     "server.name": "Тут название сервера на главной странице.",
     "server.ip": "Тут IPv4 сервера. В открытом JSON его увидят все. Чтобы оставить адрес только в сборке, очистите ip и поставьте port равным 0.",
     "server.port": "Тут игровой порт числом без кавычек.",
-    "cache.url": "Тут ссылка на кеш. Вставьте общедоступную ссылку Google Диска на единый game.zip, например https://drive.google.com/file/d/ID/view?usp=sharing, либо прямую HTTPS-ссылку.",
+    "cache.url": "https://drive.google.com/file/d/1xizb6nDCT90UjRcdOpD47eXuhXzx85CO/view?usp=drive_link",
     "cache.version": "Тут версия кеша. Меняйте при замене игрового архива.",
     "cache.bytes": "Тут точный размер game.zip в байтах. Для исходного V7 уже заполнен.",
     "cache.sha256": "Тут SHA-256 единого game.zip. Для исходного V7 уже заполнен.",
