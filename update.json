@@ -1,26 +1,36 @@
 {
   "launcherVersion": "1.1.0",
-  "serverName": "REDAPPLE CRMP",
-  "serverIp": "54.38.117.79",
-  "serverPort": 7771,
-  "cacheVersion": "REDAPPLERP",
-  "cacheUrl": "https://drive.usercontent.google.com/download?id=1xizb6nDCT90UjRcdOpD47eXuhXzx85CO&export=download&authuser=0",
-  "cacheSha256": "V7",
-  "apkUrl": "ТУТ ВСТАВЬ ПРЯМУЮ HTTPS ССЫЛКУ НА APK",
-  "iosUpdateUrl": "",
-  "communityUrl": "https://vk.com/redapple_rp",
-  "testMode": true,
-  "_instructions": {
-    "launcherVersion": "Версия установленного приложения сравнивается с этим полем. Совпадает — обновление не требуется; отличается — предлагается обновление. Подпись JSON не нужна.",
-    "serverName": "Тут название сервера.",
-    "serverIp": "Тут IPv4 сервера. В публичном JSON виден всем.",
-    "serverPort": "Тут порт сервера числом.",
-    "cacheVersion": "V7 — встроенный индекс 629 файлов.",
-    "cacheUrl": "Тут ссылка Google Drive на ОДИН полный ZIP, доступ «всем у кого есть ссылка».",
-    "cacheSha256": "Необязательный SHA-256 полного ZIP, 64 строчные hex-символа; проверка каждого файла V7 обязательна.",
-    "apkUrl": "Тут прямая HTTPS-ссылка на подписанный APK, той же подписью и package ID.",
-    "iosUpdateUrl": "Тут HTTPS-ссылка на TestFlight/App Store; IPA не устанавливается через APK.",
-    "communityUrl": "Тут ссылка ВК.",
-    "testMode": "true — не блокировать вход из-за отсутствия ответа статуса; false — обычная проверка."
-  }
+  "server": {
+    "name": "REDAPPLE CRMP",
+    "ip": "54.38.117.79",
+    "port": 7771
+  },
+  "cache": {
+    "version": "V7",
+    "url": "",
+    "bytes": 1151094735,
+    "sha256": "8783ae25b3eb38e6457f82ee05fb47c372d396d20eba364b45fa7acf93ea532f"
+  },
+  "apk": {
+    "url": "",
+    "bytes": 0,
+    "sha256": ""
+  },
+  "iosUrl": "",
+  "_help": {
+    "launcherVersion": "Тут версия опубликованного лаунчера, например 1.1.1. Установленная версия 1.1.0 предложит обновление только на более новую.",
+    "server.name": "Тут название сервера на главной странице.",
+    "server.ip": "Тут IPv4 сервера. В открытом JSON его увидят все. Чтобы оставить адрес только в сборке, очистите ip и поставьте port равным 0.",
+    "server.port": "Тут игровой порт числом без кавычек.",
+    "cache.url": "Тут ссылка на кеш. Вставьте общедоступную ссылку Google Диска на единый game.zip, например https://drive.google.com/file/d/ID/view?usp=sharing, либо прямую HTTPS-ссылку.",
+    "cache.version": "Тут версия кеша. Меняйте при замене игрового архива.",
+    "cache.bytes": "Тут точный размер game.zip в байтах. Для исходного V7 уже заполнен.",
+    "cache.sha256": "Тут SHA-256 единого game.zip. Для исходного V7 уже заполнен.",
+    "apk.url": "Тут прямая HTTPS-ссылка на новый подписанный APK или ссылка Google Диска на файл. Оставьте пустой, пока сборки нет.",
+    "apk.bytes": "Тут размер нового APK в байтах. Заполняется скриптом публикации.",
+    "apk.sha256": "Тут SHA-256 нового APK. Заполняется скриптом публикации.",
+    "iosUrl": "Тут необязательная ссылка на страницу приложения в App Store или TestFlight.",
+    "signature": "Значение генерируется при подписи. После правок выполните SignUpdate.bat и публикуйте файл из Publish. Никогда не загружайте закрытые ключи."
+  },
+  "signature": ""
 }
